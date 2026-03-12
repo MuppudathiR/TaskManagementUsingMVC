@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+<style>
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+width:96vw;
+height:96vh;
+    background: cadetblue;
+
+}
+button{
+    background-color: rgb(40, 85, 100);
+    color: white;
+}
+#container{
+    width:90%;
+    height:100%
+}
+#inputDiv {
+    border: none;
+    border-radius: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background: beige;
+}
+#taskdiv {
+    border: none;
+    border-radius: 20px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+input{
+    width: 300px;
+    height: 50px;
+    }
+    
+
+.taskMiniDiv {
+    width: 15%;
+    height: 6rem;
+    padding: 20px;
+    border-radius: 15px;
+    background: azure;
+    border: none;
+    text-align:center;
+}
+button{
+    width: 400px;
+    height: 57px;
+    font-size: large;
+    border: none;
+    border-radius: 14px;
+}
+h1{
+font-size:3rem
+}
+</style>
+<script type="text/javascript" src="../js/script.js" defer></script>
+</head>
+<body>
+
+	<div id="container">
+		<div id="inputDiv">
+			<h1>To do Management</h1>
+			<p>Enter the Task</p>
+			<input type="text" id="taskName">
+			<p>Enter the description</p>
+			<input type="text" id="description">
+			<button id="add">Add Task</button>
+		</div>
+		<div id="taskdiv"></div>
+	</div>
+
+</body>
+</html>
